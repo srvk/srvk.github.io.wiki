@@ -1,3 +1,4 @@
+`
 bash-3.2$ docker build -t fmetze/docker-desktop git://github.com/rogaha/docker-desktop.git
 bash-3.2$ CONTAINER_ID=$(docker run -d -P fmetze/docker-desktop)
 bash-3.2$ echo $(docker logs $CONTAINER_ID | sed -n 1p)
@@ -11,3 +12,4 @@ bash-3.2$ ssh -o StrictHostKeyChecking=no -X docker@`boot2docker ip` -p `docker 
 bash-3.2$ docker stop XXX
 bash-3.2$ docker commit NUM ubuntu-kaldi
 NUMNUM
+`
