@@ -1,6 +1,4 @@
-# README #
-
-This is the README for the CRI Kitchen Sandbox on Bitbucket/ Docker
+Docker is a "container" technology.
 
 ### Docker Important Steps ###
 
