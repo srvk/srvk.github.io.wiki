@@ -2,7 +2,6 @@ A very convenient way to run SRVK VMs: fire up an Amazon Machine Image (AMI) on 
 
 The following VMs are currently available:
 
-* TEDLIUM
+* [TEDLIUM](https://github.com/srvk/tedlium)
 
 How to get them? Simply search for "speech recognition" in the list of publicly available AMIs. Not available in all regions.
-
