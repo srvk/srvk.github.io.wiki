@@ -1,1 +1,3 @@
-This is a README for Vagrant
+Vagrant is the tool we use for "provisioning" VMs, i.e. describing its contents in a text file, and then building the VM using this file as input, so that it can be run in a certain environment. If this does not make sense to you, read [this](https://www.normation.com/en/blog/2013/09/24/vagrant-virtual-machine-provisioning-made-easy/). 
+
+More to come ...
