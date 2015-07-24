@@ -4,3 +4,5 @@ The following VMs are currently available:
 
 * TEDLIUM
 
+How to get them? Simply search for "speech recognition" in the list of publicly available AMIs. Not available in all regions.
+
