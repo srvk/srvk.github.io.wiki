@@ -3,7 +3,7 @@ Welcome to [The Speech Recognition Virtual Kitchen's](http://speechkitchen.org) 
 The [Github repository](https://github.com/srvk) contains our source code (if available). Typically, we provision with [Vagrant](https://www.vagrantup.com/), but some machines are also available as [Docker](https://docker.com) containers.
 
 ### Machine Descriptions
-Using the code in these repositories, you can build a VM (or a container) locally. You can then easily make changes, or build the VM so that it runs optimally on your own cluster or various cloud providers.
+Using the code in these repositories, you can build a VM (or a container) locally. You can then easily make changes, or build the VM so that it runs optimally on your own cluster or various cloud providers. If you want to download a ready-to-run VM, go to our [main website](http://speechkitchen.org).
 
 * [Prix Fixe]() (A very basic VM - coming soon)
 * [offline-transcriber](https://github.com/srvk/uni-transcriber/Docker) This is an installation of Tanel Alumaes [kaldi-offline-transcriber](https://github.com/alumae/kaldi-offline-transcriber) in a Docker container, using the live-decode approach
