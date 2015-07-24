@@ -1,6 +1,4 @@
-Welcome to [The Speech Recognition Virtual Kitchen's](http://speechkitchen.org/) Wiki.
-
-The [main website](http://speechkitchen.org/) contains read-made VMs for download. This [Github repository](https://github.com/srvk) contains the corresponding source code (if available). Typically, we provision with [Vagrant](https://www.vagrantup.com/), but some machines are also (or only) available as [Docker](https://docker.com) containers.
+This is the Wiki that goes with the Speech Recognition Virtual Kitchen's [Github repository](https://github.com/srvk). If you are looking for ready-to-run VMs, go to the [main website](http://speechkitchen.org/). This [repository](https://github.com/srvk) contains the corresponding source code (if available). Typically, we provision with [Vagrant](https://www.vagrantup.com/), but some machines are also (or only) available as [Docker](https://docker.com) containers.
 
 Documentation is available for [Vagrant](https://github.com/srvk/srvk.github.io/wiki/Vagrant-README), [Docker](https://github.com/srvk/srvk.github.io/wiki/Docker-README), and [AWS](https://github.com/srvk/srvk.github.io/wiki/AWS-AMI-README).
 
