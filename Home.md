@@ -1,9 +1,10 @@
-# Welcome
 Welcome to [The Speech Recognition Virtual Kitchen's](http://speechkitchen.org) Wiki.
 
-The [Github repository](https://github.com/srvk) contains our source code (if available). Typically, we provision with [Vagrant](https://www.vagrantup.com/), but some machines are also available as [Docker](https://docker.com) containers. Some repositories also contain "add-on" stuff that you can install into an existing VM.
+The [Github repository](https://github.com/srvk) contains our source code (if available). Typically, we provision with [Vagrant](https://www.vagrantup.com/), but some machines are also available as [Docker](https://docker.com) containers.
 
 ### Machine Descriptions
+Using the code in these repositories, you can build a VM (or a container) locally. You can then easily make changes, or build the VM so that it runs optimally on your own cluster or various cloud providers.
+
 * [Prix Fixe]() (A very basic VM - coming soon)
 * [offline-transcriber](https://github.com/srvk/uni-transcriber/Docker) This is an installation of Tanel Alumaes [kaldi-offline-transcriber](https://github.com/alumae/kaldi-offline-transcriber) in a Docker container, using the live-decode approach
 * [swbd-transcriber](https://github.com/srvk/swbd-transcriber/Docker) This transcribes telephony conversations, using the offline-transcriber.
@@ -13,5 +14,9 @@ The [Github repository](https://github.com/srvk) contains our source code (if av
 * [Kaldi Base Box](https://github.com/Mario-kaldi/Vagrant)
 [//]: # (* [Arabic Transcriber](https://github.com/srvk/Arabic-transcriber/Vagrant))
 [//]: # ([WIKI](https://github.com/srvk/WELCOME/wiki/ArabicTranscriber))
-* [Kaldi Language Model Builder](https://github.com/srvk/srvk-sandbox/wiki/browse/VagrantMachines/KaldiLmBuild) an add-on to Kaldi experiments to build language models from sample text [KaldiLmBuild](https://github.com/srvk/srvk-sandbox/wiki/Kaldi-Language-Model-Build)
 * [tedlium](https://github.com/srvk/srvk-sandbox/tree/master/Vagrant/tedlium) a fully open-source Kaldi training setup which also has a graphical user interface with error analysis for speech developers.
+
+### Add-On Experiments
+Some repositories do not contain code to re-build a VM, but contain "add-on" stuff that you can install into an existing VM in order to install its functionality.
+
+* [Kaldi Language Model Builder](https://github.com/srvk/srvk-sandbox/wiki/browse/VagrantMachines/KaldiLmBuild) an add-on to Kaldi experiments to build language models from sample text [KaldiLmBuild](https://github.com/srvk/srvk-sandbox/wiki/Kaldi-Language-Model-Build)
