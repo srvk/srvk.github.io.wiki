@@ -4,7 +4,7 @@ The [main website](http://speechkitchen.org/) contains read-made VMs for downloa
 
 Documentation is available for [Vagrant](https://github.com/srvk/srvk.github.io/wiki/Vagrant-README), [Docker](https://github.com/srvk/srvk.github.io/wiki/Docker-README), and [AWS](https://github.com/srvk/srvk.github.io/wiki/AWS-AMI-README).
 
-### Machine Descriptions
+### Available Machines
 Using the code in these repositories, you can build a VM (or a container) locally. You can then easily make changes, or build the VM so that it runs optimally on your own cluster or various cloud providers.
 
 * [Prix Fixe]() (A very basic VM - coming soon)
