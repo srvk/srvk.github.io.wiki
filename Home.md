@@ -1,12 +1,11 @@
 # Welcome
-Welcome to the start page of the Speech Recognition Virtual Kitchen Docker and Vagrant sandbox Github Repository
+Welcome to [The Speech Recognition Virtual Kitchen's](http://speechkitchen.org) Wiki.
 
-## Overview
-This page describes several machines from the [Speech Recognition Virtual Kitchen](http://speechkitchen.org) implemented as [Docker](https://docker.com) and [Vagrant](https://www.vagrantup.com/) machines
+The [Github repository](https://github.com/srvk) contains our source code (if available). Typically, we provision with [Vagrant](https://www.vagrantup.com/), but some machines are also available as [Docker](https://docker.com) containers. Some repositories also contain "add-on" stuff that you can install into an existing VM.
 
 ### Machine Descriptions
-* [Prix Fixe]() ( coming soon )
-* [offline-transcriber](https://github.com/srvk/uni-transcriber/Docker) This is an installation of Tanel Alumaes kaldi-offline-transcriber in a Docker container, using the live-decode one
+* [Prix Fixe]() (A very basic VM - coming soon)
+* [offline-transcriber](https://github.com/srvk/uni-transcriber/Docker) This is an installation of Tanel Alumaes [kaldi-offline-transcriber](https://github.com/alumae/kaldi-offline-transcriber) in a Docker container, using the live-decode approach
 * [swbd-transcriber](https://github.com/srvk/swbd-transcriber/Docker) This transcribes telephony conversations, using the offline-transcriber.
 * [ivw (Interaction in Virtual Worlds)](https://github.com/srvk/ivw/Vagrant)
 * [Mario XFCE](https://github.com/srvk/Mario-XFCE/Vagrant)
