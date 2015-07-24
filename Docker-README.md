@@ -1,4 +1,4 @@
-Docker is a "container" technology.
+[Docker](https://docker.com) is a "container" technology, which means that you are not really running a Virtual Machine, but something more lightweight. If it is not clear to you why we and you might want to use this, maybe read [this](http://opensource.com/resources/what-docker).
 
 ### Docker Important Steps ###
 
