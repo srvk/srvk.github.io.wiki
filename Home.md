@@ -5,18 +5,16 @@ Documentation is available for [Vagrant](https://github.com/srvk/srvk.github.io/
 ### Available Machines
 Using the code in these repositories, you can build a VM (or a container) locally. You can then easily make changes, or build the VM so that it runs optimally on your own cluster or various cloud providers.
 
-* [Prix Fixe]() (A very basic VM - coming soon)
-* [offline-transcriber](https://github.com/srvk/uni-transcriber/Docker) This is an installation of Tanel Alumaes [kaldi-offline-transcriber](https://github.com/alumae/kaldi-offline-transcriber) in a Docker container, using the live-decode approach
-* [swbd-transcriber](https://github.com/srvk/swbd-transcriber/Docker) This transcribes telephony conversations, using the offline-transcriber.
-* [ivw (Interaction in Virtual Worlds)](https://github.com/srvk/ivw/Vagrant)
-* [Mario XFCE](https://github.com/srvk/Mario-XFCE/Vagrant)
-* [Mario Base Box](https://github.com/Mario-base/Vagrant)
-* [Kaldi Base Box](https://github.com/Mario-kaldi/Vagrant)
+* [Prix Fixe](http://speechkitchen.org/prix-fixe-vm/) (A very basic VM - coming soon)
+* [ivw (Interaction in Virtual Worlds)](https://github.com/srvk/ivw)
+* [Mario XFCE](https://github.com/srvk/Mario-XFCE) A very simple demo of launching an XFCE panel in a window, to bring up other X11 windowed applications from within a Vagrant virtual machine.
+* [Mario Base Box](https://github.com/Mario-base/Vagrant) This is the Mario Vagrant base box, which is a vanilla Ubuntu 14.04 install configured with audio and X11 forwarding, and nothing else
+* [Kaldi Base Box](https://github.com/Mario-kaldi/Vagrant) Starting with the Mario Vagrant base box, this code installs Kaldi 'from scratch'
 [//]: # (* [Arabic Transcriber](https://github.com/srvk/Arabic-transcriber/Vagrant))
 [//]: # ([WIKI](https://github.com/srvk/WELCOME/wiki/ArabicTranscriber))
-* [tedlium](https://github.com/srvk/srvk-sandbox/tree/master/Vagrant/tedlium) a fully open-source Kaldi training setup which also has a graphical user interface with error analysis for speech developers.
+* [tedlium](https://github.com/srvk/tedlium) a fully open-source Kaldi training setup which also has a graphical user interface with error analysis for speech developers.
 
 ### Add-On Experiments
 Some repositories do not contain code to re-build a VM, but contain "add-on" stuff that you can install into an existing VM in order to install its functionality.
 
-* [Kaldi Language Model Builder](https://github.com/srvk/Kaldi-LM-Build) an add-on to Kaldi experiments to build language models from sample text [KaldiLmBuild on SpeechKitchen.org](http://speechkitchen.org/kaldi-language-model-building/)
+* [Kaldi-LM-Build](https://github.com/srvk/Kaldi-LM-Build) an add-on for Kaldi experiments to build language models from sample text [Kaldi Language Model Building on SpeechKitchen.org](http://speechkitchen.org/kaldi-language-model-building/)
