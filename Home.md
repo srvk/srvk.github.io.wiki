@@ -19,4 +19,4 @@ Using the code in these repositories, you can build a VM (or a container) locall
 ### Add-On Experiments
 Some repositories do not contain code to re-build a VM, but contain "add-on" stuff that you can install into an existing VM in order to install its functionality.
 
-* [Kaldi Language Model Builder](https://github.com/srvk/srvk-sandbox/wiki/browse/VagrantMachines/KaldiLmBuild) an add-on to Kaldi experiments to build language models from sample text [KaldiLmBuild](https://github.com/srvk/srvk-sandbox/wiki/Kaldi-Language-Model-Build)
+* [Kaldi Language Model Builder](https://github.com/srvk/Kaldi-LM-Build) an add-on to Kaldi experiments to build language models from sample text [KaldiLmBuild on SpeechKitchen.org](http://speechkitchen.org/kaldi-language-model-building/)
