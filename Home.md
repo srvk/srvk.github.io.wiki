@@ -5,14 +5,16 @@ Documentation is available for [Vagrant](https://github.com/srvk/srvk.github.io/
 ### Available Machines
 Using the code in these repositories, you can build a VM (or a container) locally. You can then easily make changes, or build the VM so that it runs optimally on your own cluster or various cloud providers.
 
-* [Prix Fixe](http://speechkitchen.org/prix-fixe-vm/) (A very basic VM - coming soon)
+* [Prix Fixe](http://speechkitchen.org/prix-fixe-vm/) (A very basic VM for first time speech recognition learning)
 * [ivw (Interaction in Virtual Worlds)](https://github.com/srvk/ivw)
+* [ivw3](https://github.com/srvk/IVW-v3) Builds on IVW; dialog system for Harry Potter-like potion making using a stack
 * [Mario XFCE](https://github.com/srvk/Mario-XFCE) A very simple demo of launching an XFCE panel in a window, to bring up other X11 windowed applications from within a Vagrant virtual machine.
 * [Mario Base Box](https://github.com/Mario-base/Vagrant) This is the Mario Vagrant base box, which is a vanilla Ubuntu 14.04 install configured with audio and X11 forwarding, and nothing else
 * [Kaldi Base Box](https://github.com/Mario-kaldi/Vagrant) Starting with the Mario Vagrant base box, this code installs Kaldi 'from scratch'
 [//]: # (* [Arabic Transcriber](https://github.com/srvk/Arabic-transcriber/Vagrant))
 [//]: # ([WIKI](https://github.com/srvk/WELCOME/wiki/ArabicTranscriber))
 * [tedlium](https://github.com/srvk/tedlium) a fully open-source Kaldi training setup which also has a graphical user interface with error analysis for speech developers.
+* [eesen-transcriber](https://github.com/srvk/eesen-transcriber) A system to transcribe audio from most audio and video formats - into subtitles and/or raw text. Based on [kaldi-offline-transcriber](https://github.com/alumae/kaldi-offline-transcriber) and [eesen](https://github.com/yajiemiao/eesen)
 
 ### Add-On Experiments
 Some repositories do not contain code to re-build a VM, but contain "add-on" stuff that you can install into an existing VM in order to install its functionality.
